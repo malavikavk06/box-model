@@ -1,0 +1,19 @@
+body{
+    border-width: 2px;
+    border-style: solid;
+    border-color: black;
+    text-align: center;
+}
+
+p{
+    text-align: left;
+}
+
+img{
+    width: 100px;
+    height: 100px;
+}
+
+ul{
+    text-align: left;
+}
